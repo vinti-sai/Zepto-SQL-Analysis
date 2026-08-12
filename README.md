@@ -132,7 +132,7 @@ Zepto-SQL-Analysis/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vinti-sai/Zepto-SQL-Analysis.git
 cd Zepto-SQL-Analysis
 ```
 
