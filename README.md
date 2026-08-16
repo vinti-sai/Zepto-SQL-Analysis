@@ -136,11 +136,7 @@ Zepto-SQL-Analysis/
 
 **GitHub Repository:** [Zepto-SQL-Analysis](https://github.com/vinti-sai/Zepto-SQL-Analysis)
 
-```bash
-git clone https://github.com/vinti-sai/Zepto-SQL-Analysis.git
-cd Zepto-SQL-Analysis
-cd Zepto-SQL-Analysis
-```
+
 
 ### 2. Open `Zepto-SQL-Analysis.sql`
 
